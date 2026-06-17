@@ -1,0 +1,6 @@
+Enter "python" in terminal
+">>>" will be visible
+type -> print("Hello world")
+Enter
+This will be printed --> Hello world
+Type >>> exit() to escape
